@@ -1,0 +1,27 @@
+{
+  "overview": "A mobile-first restaurant website for Nehdo Kathiyawadi Restaurant featuring a rustic Kathiyawadi village theme, dynamic daily menu with admin panel, pricing plans, gallery, and local SEO for Ahmedabad.",
+  "features": [
+    "Sticky navbar with smooth scroll navigation",
+    "Hero section with Gujarati tagline and earthy village aesthetic",
+    "Admin-protected daily menu updatable from a simple panel",
+    "Unlimited (₹130) vs Limited (₹100) pricing comparison cards",
+    "Gallery grid with warm earthy food photos",
+    "Floating WhatsApp button with pre-filled message",
+    "Contact form with validation",
+    "SEO meta tags and JSON-LD schema for local Ahmedabad search",
+    "Mobile-first responsive layout"
+  ],
+  "category": "restaurant-food-beverage",
+  "tags": [
+    "restaurant",
+    "gujarati",
+    "kathiyawadi",
+    "food",
+    "ahmedabad",
+    "thali",
+    "admin-panel",
+    "seo",
+    "landing-page"
+  ],
+  "last_updated": "2026-04-30T19:14:07.225Z"
+}

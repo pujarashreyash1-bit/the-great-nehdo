@@ -1,0 +1,26 @@
+type Result_1 = 
+ variant {
+   err: text;
+   ok;
+ };
+type Result = 
+ variant {
+   err: text;
+   ok: DailyMenuItem;
+ };
+type MenuItemId = nat;
+type DailyMenuItem = 
+ record {
+   description: opt text;
+   id: MenuItemId;
+   name: text;
+ };
+service : {
+  addMenuItem: (password: text, name: text, description: opt text) ->
+   (Result);
+  deleteMenuItem: (password: text, id: MenuItemId) -> (Result_1);
+  getDailyMenu: () -> (vec DailyMenuItem) query;
+  updateMenuItem: (password: text, id: MenuItemId, name: text, description:
+   opt text) -> (Result);
+  verifyPassword: (password: text) -> (bool) query;
+}
